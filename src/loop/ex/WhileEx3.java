@@ -1,0 +1,20 @@
+package loop.ex;
+
+public class WhileEx3 {
+
+    public static void main(String[] args) {
+
+        int max = 3;
+        int num = 1;
+        int sum = 0;
+
+        while (num <= max) {
+
+            sum += num;
+
+            num++;
+        }
+
+        System.out.println(sum);
+    }
+}
